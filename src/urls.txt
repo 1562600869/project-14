@@ -1,0 +1,10 @@
+# 示例 URL 列表文件
+# 每行一个图片 URL，以 # 开头的行为注释
+# 用法: node src/downloader.js urls.txt
+
+https://www.w3.org/Graphics/PNG/nurbcup2si.png
+https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/PNG_transparency_demonstration_1.png/280px-PNG_transparency_demonstration_1.png
+https://httpbin.org/image/jpeg
+https://httpbin.org/image/png
+# 下面这个URL故意包含时间戳格式的文件名
+https://example.com/images/IMG_20240329_143022.jpg

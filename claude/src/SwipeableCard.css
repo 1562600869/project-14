@@ -1,0 +1,55 @@
+.swipeable-card-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  margin: 8px 0;
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* 背景操作区（删除 / 标记完成） */
+.swipeable-card-action {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  pointer-events: none;
+}
+
+.swipeable-card-action--complete {
+  left: 0;
+  right: 50%;
+  justify-content: flex-start;
+  background: linear-gradient(90deg, #34c759, #30d158);
+  border-radius: 12px;
+}
+
+.swipeable-card-action--delete {
+  right: 0;
+  left: 50%;
+  justify-content: flex-end;
+  background: linear-gradient(270deg, #ff3b30, #ff453a);
+  border-radius: 12px;
+}
+
+.swipeable-card-action__text {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+/* 前景卡片 */
+.swipeable-card-content {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  will-change: transform;
+}
